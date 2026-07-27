@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Semak Scam | Malaysia Scam Shield</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🛡️ Semak Scam <span class="subtitle">Malaysia Scam Shield</span></h1>
+    <p class="tagline">Tampal mesej mencurigakan, dapatkan semakan segera. / Paste a suspicious message, get an instant check.</p>
+  </header>
+
+  <main>
+    <section class="input-panel">
+      <label for="message-input">Tampal mesej di sini / Paste the message here</label>
+      <textarea id="message-input" rows="6" placeholder="Contoh: Saya pegawai Bank Negara, anda perlu pindahkan wang ke akaun selamat..."></textarea>
+      <button id="check-text-btn">Semak Mesej / Check Message</button>
+
+      <div class="divider">— atau / or —</div>
+
+      <label for="image-input">Muat naik tangkapan skrin / Upload a screenshot</label>
+      <input type="file" id="image-input" accept="image/png, image/jpeg, image/webp, image/gif" />
+      <button id="check-image-btn">Semak Gambar / Check Screenshot</button>
+
+      <p class="privacy-notice">
+        🔒 <strong>Privasi / Privacy:</strong> Mesej anda dianalisa serta-merta dan <em>tidak disimpan</em> di pelayan kami.
+        Your message is analyzed instantly and is <em>not stored</em> on our server.
+      </p>
+    </section>
+
+    <section id="verdict-panel" class="verdict-panel hidden" aria-live="polite">
+      <div id="verdict-card" class="verdict-card">
+        <div class="verdict-header">
+          <span id="verdict-icon" class="verdict-icon"></span>
+          <h2 id="verdict-title"></h2>
+        </div>
+        <p id="verdict-category"></p>
+        <p id="verdict-explanation"></p>
+
+        <div id="redflags-block" class="hidden">
+          <h3>🚩 Red flags dikesan / Red flags detected</h3>
+          <ul id="redflags-list"></ul>
+        </div>
+
+        <div class="action-block">
+          <h3>Apa perlu buat / What to do</h3>
+          <p id="verdict-action"></p>
+        </div>
+
+        <div class="report-links">
+          <a href="tel:997" class="report-btn">📞 Call 997 (NSRC)</a>
+          <a href="https://semakmule.rmp.gov.my/" target="_blank" rel="noopener" class="report-btn">🔍 Semak Mule</a>
+          <button id="read-aloud-btn" class="report-btn">🔊 Baca Kuat / Read Aloud</button>
+        </div>
+      </div>
+    </section>
+
+    <p id="status-message" class="status-message"></p>
+  </main>
+
+  <footer>
+    <p>Alat ini bukan pengganti nasihat rasmi. Sentiasa sahkan dengan sumber rasmi.<br/>
+    This tool is not a substitute for official advice. Always verify with official sources.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

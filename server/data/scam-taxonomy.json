@@ -1,0 +1,206 @@
+{
+  "version": "2026-07-27",
+  "sources": [
+    "Bank Negara Malaysia Macau Scam advisory (bnm.gov.my/macauscam)",
+    "Maybank2u phishing & fake-app security alerts",
+    "CIMB phishing & fraud awareness page",
+    "DHL / courier fraud awareness advisories",
+    "PDRM CCID public scam-case figures (Jan-Nov 2025)",
+    "MyCERT (CyberSecurity Malaysia) advisories"
+  ],
+  "reportLinks": {
+    "nsrcPhone": "997",
+    "semakMule": "https://semakmule.rmp.gov.my/"
+  },
+  "categories": [
+    {
+      "id": "macau_scam",
+      "name": {
+        "en": "Macau Scam (fake police / court / officer)",
+        "ms": "Scam Macau (penyamaran polis / mahkamah / pegawai)",
+        "zh": "澳门骗局（冒充警察/法院/官员）",
+        "ta": "மக்காவ் மோசடி (போலீஸ்/நீதிமன்ற அதிகாரி போலி)"
+      },
+      "description": {
+        "en": "Caller claims to be police, a court officer, customs, or a bank fraud department, accuses you of a crime or a parcel/tax issue, and pressures you into a video call and a bank transfer to a 'safe account'.",
+        "ms": "Pemanggil mendakwa sebagai polis, pegawai mahkamah, kastam, atau bahagian penipuan bank, menuduh anda terlibat jenayah atau isu bungkusan/cukai, dan menekan anda membuat panggilan video serta pindahan wang ke 'akaun selamat'.",
+        "zh": "来电者自称是警察、法院官员、海关或银行反欺诈部门，指控你涉及犯罪或包裹/税务问题，并施压要求视频通话及将钱转到所谓的\"安全账户\"。",
+        "ta": "அழைப்பு செய்பவர் காவல்துறை, நீதிமன்ற அதிகாரி, சுங்கம் அல்லது வங்கி மோசடி பிரிவு என கூறி, நீங்கள் குற்றத்தில் ஈடுபட்டதாகவோ பார்சல்/வரி பிரச்சனை உள்ளதாகவோ குற்றம் சாட்டி, வீடியோ அழைப்பு மற்றும் 'பாதுகாப்பான கணக்கிற்கு' பணம் அனுப்ப அழுத்தம் கொடுப்பார்."
+      },
+      "redFlags": {
+        "en": ["safe account", "video call to verify", "warrant of arrest", "customs seized your parcel", "you are involved in a crime", "do not tell anyone", "bank negara officer", "transfer to verify your identity", "money laundering investigation"],
+        "ms": ["akaun selamat", "panggilan video untuk pengesahan", "waran tangkap", "bungkusan anda ditahan kastam", "anda terlibat jenayah", "jangan beritahu sesiapa", "pegawai bank negara", "pindahkan wang untuk sahkan identiti", "siasatan pengubahan wang haram"],
+        "zh": ["安全账户", "视频通话核实", "逮捕令", "海关扣押包裹", "涉及洗钱", "不要告诉任何人", "银行官员", "转账验证身份"],
+        "ta": ["பாதுகாப்பான கணக்கு", "வீடியோ அழைப்பு சரிபார்ப்பு", "கைது வாரண்ட்", "பணமோசடி விசாரணை", "யாரிடமும் சொல்ல வேண்டாம்"]
+      },
+      "recommendedAction": {
+        "en": "Real police/courts/banks never ask you to transfer money to a 'safe account' or demand secrecy. Hang up. Do not transfer anything. Call 997 (NSRC) immediately if you already sent money.",
+        "ms": "Polis/mahkamah/bank sebenar tidak akan minta anda pindah wang ke 'akaun selamat' atau minta anda rahsiakannya. Letak telefon. Jangan pindah sebarang wang. Hubungi 997 (NSRC) serta-merta jika anda sudah menghantar wang.",
+        "zh": "真正的警察/法院/银行绝不会要求你把钱转到\"安全账户\"或要求你保密。请挂断电话，不要转账。如果已经汇款，请立即拨打997（NSRC）。",
+        "ta": "உண்மையான காவல்துறை/நீதிமன்றம்/வங்கி ஒருபோதும் 'பாதுகாப்பான கணக்கிற்கு' பணம் அனுப்பச் சொல்லாது அல்லது ரகசியமாக வைக்கச் சொல்லாது. அழைப்பைத் துண்டியுங்கள். எதையும் அனுப்ப வேண்டாம். ஏற்கனவே பணம் அனுப்பியிருந்தால் உடனே 997 (NSRC) ஐ அழைக்கவும்."
+      }
+    },
+    {
+      "id": "courier_parcel_scam",
+      "name": {
+        "en": "Courier / Parcel Scam",
+        "ms": "Scam Bungkusan / Kurier",
+        "zh": "快递/包裹骗局",
+        "ta": "பார்சல்/கூரியர் மோசடி"
+      },
+      "description": {
+        "en": "SMS/WhatsApp claiming a Pos Laju, J&T, or DHL parcel could not be delivered or is stuck in customs, asking you to pay a small fee or click a link.",
+        "ms": "SMS/WhatsApp mendakwa bungkusan Pos Laju, J&T, atau DHL gagal dihantar atau tersekat di kastam, meminta anda bayar yuran kecil atau klik pautan.",
+        "zh": "短信/WhatsApp声称你的Pos Laju、J&T或DHL包裹无法派送或被海关扣留，要求你支付小额费用或点击链接。",
+        "ta": "Pos Laju, J&T அல்லது DHL பார்சல் டெலிவரி செய்ய முடியவில்லை அல்லது சுங்கத்தில் சிக்கியுள்ளது என SMS/WhatsApp கூறி, சிறிய கட்டணம் செலுத்தவோ இணைப்பைக் கிளிக் செய்யவோ கேட்கும்."
+      },
+      "redFlags": {
+        "en": ["parcel could not be delivered", "pay a small fee to release", "outstanding customs duty", "update your address here", "your parcel is on hold", "click the link to reschedule"],
+        "ms": ["bungkusan gagal dihantar", "bayar yuran kecil untuk lepaskan", "cukai kastam tertunggak", "kemaskini alamat di sini", "bungkusan anda ditahan", "klik pautan untuk jadual semula"],
+        "zh": ["包裹无法派送", "支付小额费用", "海关关税未缴", "点击链接更新地址", "包裹被扣留"],
+        "ta": ["பார்சல் டெலிவரி செய்ய முடியவில்லை", "சிறிய கட்டணம் செலுத்தவும்", "சுங்க வரி நிலுவை", "இணைப்பைக் கிளிக் செய்யவும்"]
+      },
+      "recommendedAction": {
+        "en": "Real courier companies never ask for payment via an SMS link. Do not click. Check your parcel directly on the courier's official app or website instead.",
+        "ms": "Syarikat kurier sebenar tidak akan minta bayaran melalui pautan SMS. Jangan klik. Semak bungkusan terus di aplikasi atau laman web rasmi syarikat kurier.",
+        "zh": "正规快递公司绝不会通过短信链接要求付款。请勿点击。请直接在快递公司的官方应用程序或网站上查询包裹。",
+        "ta": "உண்மையான கூரியர் நிறுவனங்கள் SMS இணைப்பு மூலம் பணம் கேட்காது. கிளிக் செய்ய வேண்டாம். கூரியர் நிறுவனத்தின் அதிகாரப்பூர்வ ஆப் அல்லது வலைத்தளத்தில் நேரடியாக பார்சலைச் சரிபார்க்கவும்."
+      }
+    },
+    {
+      "id": "bank_phishing",
+      "name": {
+        "en": "Bank Phishing / Smishing",
+        "ms": "Pancingan Data Bank (Phishing/Smishing)",
+        "zh": "银行网络钓鱼/短信诈骗",
+        "ta": "வங்கி ஃபிஷிங்/ஸ்மிஷிங்"
+      },
+      "description": {
+        "en": "Fake SMS or email pretending to be Maybank, CIMB, Public Bank etc, warning of suspicious login attempts or account suspension, urging you to click a link and enter your banking credentials or OTP.",
+        "ms": "SMS atau e-mel palsu menyamar sebagai Maybank, CIMB, Public Bank dan lain-lain, memberi amaran log masuk mencurigakan atau akaun digantung, mendesak anda klik pautan dan masukkan kata laluan atau OTP.",
+        "zh": "冒充Maybank、CIMB、Public Bank等的虚假短信或电子邮件，警告可疑登录或账户暂停，诱导你点击链接并输入银行凭证或验证码。",
+        "ta": "Maybank, CIMB, Public Bank போன்றவை போல் போலி SMS/மின்னஞ்சல், சந்தேகத்திற்குரிய உள்நுழைவு அல்லது கணக்கு இடைநிறுத்தம் என எச்சரித்து, இணைப்பைக் கிளிக் செய்து வங்கி விவரங்கள்/OTP ஐ உள்ளிடச் சொல்லும்."
+      },
+      "redFlags": {
+        "en": ["suspicious login attempt", "your account will be suspended", "verify your account now", "click here to secure your account", "enter your otp", "unusual activity detected on your account"],
+        "ms": ["percubaan log masuk mencurigakan", "akaun anda akan digantung", "sahkan akaun anda sekarang", "klik di sini untuk lindungi akaun", "masukkan otp anda", "aktiviti luar biasa dikesan pada akaun anda"],
+        "zh": ["检测到可疑登录", "您的账户将被暂停", "立即验证您的账户", "点击这里保护账户", "输入您的验证码"],
+        "ta": ["சந்தேகத்திற்குரிய உள்நுழைவு", "உங்கள் கணக்கு இடைநிறுத்தப்படும்", "இப்போது சரிபார்க்கவும்", "OTP ஐ உள்ளிடவும்"]
+      },
+      "recommendedAction": {
+        "en": "Banks never send links asking for your password or OTP by SMS/email. Do not click. Open your bank's official app directly instead, or call the bank's official hotline printed on your card.",
+        "ms": "Bank tidak akan menghantar pautan meminta kata laluan atau OTP melalui SMS/e-mel. Jangan klik. Buka terus aplikasi rasmi bank anda, atau hubungi talian rasmi bank yang tertera di kad anda.",
+        "zh": "银行绝不会通过短信/电子邮件发送链接索取密码或验证码。请勿点击。请直接打开你银行的官方应用程序，或拨打卡片上印的银行官方热线。",
+        "ta": "வங்கிகள் SMS/மின்னஞ்சல் மூலம் கடவுச்சொல் அல்லது OTP கேட்டு இணைப்பு அனுப்பாது. கிளிக் செய்ய வேண்டாம். உங்கள் வங்கியின் அதிகாரப்பூர்வ ஆப்பை நேரடியாக திறக்கவும் அல்லது கார்டில் அச்சிடப்பட்ட வங்கியின் அதிகாரப்பூர்வ ஹாட்லைனை அழைக்கவும்."
+      }
+    },
+    {
+      "id": "fake_apk",
+      "name": {
+        "en": "Fake Banking App (APK) Link",
+        "ms": "Pautan Aplikasi Bank Palsu (APK)",
+        "zh": "虚假银行应用（APK）链接",
+        "ta": "போலி வங்கி ஆப் (APK) இணைப்பு"
+      },
+      "description": {
+        "en": "A link or .apk file sent via WhatsApp/SMS claiming to be a bank, government, or delivery app update; installing it lets scammers read your SMS/OTP and drain your bank account.",
+        "ms": "Pautan atau fail .apk dihantar melalui WhatsApp/SMS mendakwa sebagai kemas kini aplikasi bank, kerajaan, atau penghantaran; memasangnya membenarkan penipu membaca SMS/OTP anda dan mengosongkan akaun bank.",
+        "zh": "通过WhatsApp/短信发送的链接或.apk文件，声称是银行、政府或快递应用的更新；安装后骗子可读取你的短信/验证码并转走你银行账户里的钱。",
+        "ta": "வங்கி, அரசு அல்லது டெலிவரி ஆப் புதுப்பிப்பு என WhatsApp/SMS மூலம் அனுப்பப்படும் இணைப்பு அல்லது .apk கோப்பு; இதை நிறுவினால் மோசடிக்காரர்கள் உங்கள் SMS/OTP ஐப் படித்து வங்கிக் கணக்கை காலி செய்வார்கள்."
+      },
+      "redFlags": {
+        "en": [".apk", "download this app to continue", "install this update", "enable unknown sources", "click to install the app"],
+        "ms": [".apk", "muat turun aplikasi ini untuk teruskan", "pasang kemas kini ini", "benarkan sumber tidak diketahui", "klik untuk pasang aplikasi"],
+        "zh": [".apk", "下载此应用程序以继续", "安装此更新", "允许未知来源"],
+        "ta": [".apk", "தொடர இந்த ஆப்ஸை பதிவிறக்கவும்", "இந்த புதுப்பிப்பை நிறுவவும்"]
+      },
+      "recommendedAction": {
+        "en": "Never install an .apk file sent by message. Only install apps from the Google Play Store or Apple App Store. Delete the message.",
+        "ms": "Jangan pasang fail .apk yang dihantar melalui mesej. Hanya pasang aplikasi dari Google Play Store atau Apple App Store. Padam mesej tersebut.",
+        "zh": "切勿安装通过消息发送的.apk文件。只从Google Play商店或Apple App Store安装应用程序。请删除该消息。",
+        "ta": "செய்தி மூலம் அனுப்பப்படும் .apk கோப்பை ஒருபோதும் நிறுவ வேண்டாம். Google Play Store அல்லது Apple App Store இலிருந்து மட்டுமே ஆப்களை நிறுவவும். செய்தியை நீக்கவும்."
+      }
+    },
+    {
+      "id": "job_scam",
+      "name": {
+        "en": "Part-Time Job Scam",
+        "ms": "Scam Kerja Sambilan",
+        "zh": "兼职骗局",
+        "ta": "பகுதி நேர வேலை மோசடி"
+      },
+      "description": {
+        "en": "Unsolicited WhatsApp/Telegram job offer promising easy high pay for simple tasks (e.g. 'optimizing' hotel bookings or product ratings), which eventually asks you to pay an upfront deposit, often in crypto.",
+        "ms": "Tawaran kerja WhatsApp/Telegram yang tidak diminta menjanjikan gaji tinggi mudah untuk tugasan ringkas (contohnya 'optimize' tempahan hotel atau rating produk), akhirnya meminta anda bayar deposit pendahuluan, selalunya dalam kripto.",
+        "zh": "未经请求的WhatsApp/Telegram工作邀约，承诺简单任务（如\"优化\"酒店预订或产品评分）即可获得丰厚报酬，最终要求你支付预付押金，通常是加密货币。",
+        "ta": "ஹோட்டல் முன்பதிவு அல்லது தயாரிப்பு மதிப்பீடுகளை 'மேம்படுத்துவது' போன்ற எளிய பணிகளுக்கு அதிக ஊதியம் வாக்குறுதியளிக்கும், கோரப்படாத WhatsApp/Telegram வேலை வாய்ப்பு; இறுதியில் முன்கூட்டியே டெபாசிட் (பெரும்பாலும் கிரிப்டோவில்) செலுத்தச் சொல்லும்."
+      },
+      "redFlags": {
+        "en": ["earn rm300 a day", "part time job whatsapp", "simple task high commission", "pay a deposit to unlock", "top up your account to withdraw", "recruiter contacted you first"],
+        "ms": ["kerja sambilan whatsapp", "tugasan mudah komisen tinggi", "bayar deposit untuk buka kunci", "top up akaun untuk keluarkan wang", "perekrut hubungi anda dahulu", "gaji rm300 sehari"],
+        "zh": ["兼职 whatsapp", "简单任务高佣金", "支付押金解锁", "充值账户才能提现"],
+        "ta": ["பகுதி நேர வேலை", "எளிய பணி அதிக கமிஷன்", "திறக்க டெபாசிட் செலுத்தவும்", "பணம் எடுக்க கணக்கில் நிரப்பவும்"]
+      },
+      "recommendedAction": {
+        "en": "A real job never asks you to pay a deposit before you're paid. If a recruiter contacted you first out of nowhere on WhatsApp, treat it as a scam. Do not top up any account.",
+        "ms": "Pekerjaan sebenar tidak akan meminta anda bayar deposit sebelum digaji. Jika perekrut menghubungi anda secara tiba-tiba di WhatsApp, anggap ia scam. Jangan top up sebarang akaun.",
+        "zh": "真正的工作绝不会在付薪前要求你先付押金。如果招聘者无缘无故主动在WhatsApp联系你，就当作是骗局。请勿给任何账户充值。",
+        "ta": "உண்மையான வேலை ஊதியம் தருவதற்கு முன் டெபாசிட் கேட்காது. ஒரு ஆட்சேர்ப்பாளர் திடீரென WhatsApp இல் தொடர்பு கொண்டால், அதை மோசடியாகக் கருதுங்கள். எந்த கணக்கிலும் பணம் நிரப்ப வேண்டாம்."
+      }
+    },
+    {
+      "id": "investment_romance_scam",
+      "name": {
+        "en": "Investment / Romance Scam",
+        "ms": "Scam Pelaburan / Cinta",
+        "zh": "投资/杀猪盘（婚恋）骗局",
+        "ta": "முதலீடு/காதல் மோசடி"
+      },
+      "description": {
+        "en": "A new online 'friend' or investment platform (often crypto, sometimes using a celebrity's face) promises guaranteed high returns, or a romantic partner met online eventually asks for money.",
+        "ms": "'Kawan' baru dalam talian atau platform pelaburan (selalunya kripto, kadangkala guna wajah selebriti) menjanjikan pulangan tinggi terjamin, atau pasangan romantik yang ditemui dalam talian akhirnya meminta wang.",
+        "zh": "一个新认识的网友或投资平台（通常是加密货币，有时冒用名人形象）承诺保证高回报，或者网恋对象最终向你要钱。",
+        "ta": "புதிய ஆன்லைன் 'நண்பர்' அல்லது முதலீட்டு தளம் (பெரும்பாலும் கிரிப்டோ, சில நேரங்களில் பிரபலங்களின் முகத்தைப் பயன்படுத்தி) உத்தரவாத அதிக வருமானம் வாக்குறுதியளிக்கும், அல்லது ஆன்லைனில் சந்தித்த காதல் துணை இறுதியில் பணம் கேட்கும்."
+      },
+      "redFlags": {
+        "en": ["guaranteed returns", "double your money", "invest with me i'll teach you", "trading platform link", "i need money for emergency, please help", "we've never met but i love you", "celebrity endorsed investment"],
+        "ms": ["pulangan dijamin", "gandakan wang anda", "labur bersama saya, saya ajar", "pautan platform dagangan", "saya perlukan wang untuk kecemasan, tolong", "kita belum jumpa tapi saya sayang awak"],
+        "zh": ["保证回报", "让你的钱翻倍", "跟我一起投资", "交易平台链接", "我需要钱应急，请帮忙"],
+        "ta": ["உத்தரவாதமான வருமானம்", "பணத்தை இரட்டிப்பாக்குங்கள்", "முதலீட்டு தளம் இணைப்பு", "எனக்கு அவசர பணம் தேவை"]
+      },
+      "recommendedAction": {
+        "en": "No legitimate investment guarantees fixed high returns, and an online partner you've never met in person asking for money is a major red flag. Stop sending money and verify independently before acting.",
+        "ms": "Tiada pelaburan sah menjamin pulangan tinggi tetap, dan pasangan dalam talian yang belum pernah anda temui meminta wang adalah amaran besar. Berhenti menghantar wang dan sahkan secara bebas sebelum bertindak.",
+        "zh": "没有任何合法投资能保证固定高回报，从未见过面的网友向你要钱是重大警讯。请立即停止汇款，并在采取行动前独立核实。",
+        "ta": "எந்த சட்டப்பூர்வ முதலீடும் நிலையான அதிக வருமானத்தை உத்தரவாதம் அளிக்காது, நேரில் சந்திக்காத ஆன்லைன் துணை பணம் கேட்பது பெரிய எச்சரிக்கை. பணம் அனுப்புவதை நிறுத்தி, செயல்படும் முன் சுயாதீனமாக சரிபார்க்கவும்."
+      }
+    },
+    {
+      "id": "jpj_saman_scam",
+      "name": {
+        "en": "JPJ Traffic Summons (Saman) Scam",
+        "ms": "Scam Saman JPJ",
+        "zh": "JPJ交通罚单骗局",
+        "ta": "JPJ போக்குவரத்து அபராத மோசடி"
+      },
+      "description": {
+        "en": "SMS/WhatsApp claiming you have an unpaid JPJ traffic summons and must pay immediately via a link to avoid a warrant or blacklist, usually with a very short deadline.",
+        "ms": "SMS/WhatsApp mendakwa anda mempunyai saman trafik JPJ tertunggak dan mesti bayar segera melalui pautan untuk elak waran atau senarai hitam, biasanya dengan tarikh akhir yang sangat singkat.",
+        "zh": "短信/WhatsApp声称你有未缴的JPJ交通罚单，必须立即通过链接付款，否则会被发出逮捕令或列入黑名单，通常附有非常短的期限。",
+        "ta": "நீங்கள் செலுத்தாத JPJ போக்குவரத்து அபராதம் உள்ளது என்றும், வாரண்ட் அல்லது பட்டியலிடலைத் தவிர்க்க உடனே இணைப்பு மூலம் செலுத்த வேண்டும் என்றும் SMS/WhatsApp கூறும், பொதுவாக மிகக் குறுகிய கெடுவுடன்."
+      },
+      "redFlags": {
+        "en": ["unpaid summons", "pay before you get blacklisted", "jpj saman link", "settle your saman immediately", "avoid warrant of arrest for saman"],
+        "ms": ["saman belum dijelaskan", "bayar sebelum disenaraihitamkan", "pautan saman jpj", "selesaikan saman anda segera", "elak waran tangkap kerana saman"],
+        "zh": ["未缴罚单", "被列入黑名单前付款", "jpj罚单链接", "立即结清罚单"],
+        "ta": ["செலுத்தப்படாத அபராதம்", "பட்டியலிடப்படுவதற்கு முன் செலுத்துங்கள்", "jpj அபராத இணைப்பு"]
+      },
+      "recommendedAction": {
+        "en": "Check and pay traffic summonses only through the official JPJ website/app (myEG or JPJ e-Saman), never through a link sent by SMS/WhatsApp.",
+        "ms": "Semak dan bayar saman trafik hanya melalui laman web/aplikasi rasmi JPJ (myEG atau JPJ e-Saman), jangan sekali-kali melalui pautan yang dihantar melalui SMS/WhatsApp.",
+        "zh": "只能通过JPJ官方网站/应用程序（myEG或JPJ e-Saman）查询和缴付交通罚单，绝不要通过短信/WhatsApp发送的链接付款。",
+        "ta": "அதிகாரப்பூர்வ JPJ வலைத்தளம்/ஆப் (myEG அல்லது JPJ e-Saman) மூலம் மட்டுமே அபராதங்களைச் சரிபார்த்து செலுத்துங்கள், SMS/WhatsApp மூலம் அனுப்பப்படும் இணைப்பு வழியாக ஒருபோதும் வேண்டாம்."
+      }
+    }
+  ]
+}
