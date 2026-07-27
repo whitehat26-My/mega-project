@@ -22,12 +22,18 @@ export interface MatchedRedFlag {
   language: Language;
 }
 
+export interface GenericSignalResult {
+  groupsMatched: string[];
+  matches: MatchedRedFlag[];
+}
+
 export interface RuleBasedResult {
   language: Language;
   bestCategory: TaxonomyCategory | null;
   score: number;
   matchedRedFlags: MatchedRedFlag[];
   allScores: { categoryId: string; score: number }[];
+  genericSignals: GenericSignalResult;
 }
 
 export interface Verdict {

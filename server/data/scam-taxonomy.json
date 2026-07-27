@@ -201,6 +201,33 @@
         "zh": "只能通过JPJ官方网站/应用程序（myEG或JPJ e-Saman）查询和缴付交通罚单，绝不要通过短信/WhatsApp发送的链接付款。",
         "ta": "அதிகாரப்பூர்வ JPJ வலைத்தளம்/ஆப் (myEG அல்லது JPJ e-Saman) மூலம் மட்டுமே அபராதங்களைச் சரிபார்த்து செலுத்துங்கள், SMS/WhatsApp மூலம் அனுப்பப்படும் இணைப்பு வழியாக ஒருபோதும் வேண்டாம்."
       }
+    },
+    {
+      "id": "prize_lottery_scam",
+      "name": {
+        "en": "Prize / Lottery Scam",
+        "ms": "Scam Hadiah / Loteri",
+        "zh": "中奖/彩票骗局",
+        "ta": "பரிசு/லாட்டரி மோசடி"
+      },
+      "description": {
+        "en": "Message claims you won a lucky draw or prize from TNG eWallet, Shopee, a bank anniversary draw, or similar, and asks you to pay a small 'processing' or 'tax' fee, or click a link to claim it, even though you never entered any contest.",
+        "ms": "Mesej mendakwa anda memenangi cabutan bertuah atau hadiah daripada TNG eWallet, Shopee, cabutan ulang tahun bank, atau seumpamanya, dan meminta anda bayar yuran 'pemprosesan' atau 'cukai' kecil, atau klik pautan untuk menuntutnya, walaupun anda tidak pernah menyertai sebarang peraduan.",
+        "zh": "消息声称你在TNG电子钱包、Shopee、银行周年庆抽奖等活动中中奖，要求你支付少量\"手续费\"或\"税费\"，或点击链接领取，即使你从未参加过任何抽奖活动。",
+        "ta": "TNG eWallet, Shopee, வங்கி ஆண்டுவிழா சீட்டு போன்றவற்றில் நீங்கள் பரிசு வென்றதாக செய்தி கூறி, சிறிய 'செயலாக்க' அல்லது 'வரி' கட்டணம் செலுத்தவோ, இணைப்பைக் கிளிக் செய்யவோ கேட்கும், நீங்கள் எந்த போட்டியிலும் பங்கேற்காமலேயே."
+      },
+      "redFlags": {
+        "en": ["you have won", "congratulations you are our lucky winner", "claim your prize now", "pay a small processing fee", "lucky draw winner", "you have been selected to receive"],
+        "ms": ["tahniah anda telah memenangi", "anda pemenang bertuah", "tuntut hadiah anda sekarang", "bayar yuran pemprosesan yang kecil", "pemenang cabutan bertuah", "anda telah dipilih untuk menerima"],
+        "zh": ["恭喜你中奖了", "你是我们的幸运中奖者", "立即领取奖品", "支付少量手续费", "幸运抽奖得主", "你已被选中获得"],
+        "ta": ["வாழ்த்துக்கள் நீங்கள் வென்றீர்கள்", "நீங்கள் எங்கள் அதிர்ஷ்டசாலி வெற்றியாளர்", "இப்போதே உங்கள் பரிசைப் பெறுங்கள்", "சிறிய செயலாக்க கட்டணம் செலுத்துங்கள்", "அதிர்ஷ்ட சீட்டு வெற்றியாளர்"]
+      },
+      "recommendedAction": {
+        "en": "You cannot win a contest you never entered, and legitimate prizes never require you to pay a fee first. Do not click the link or pay anything. Delete the message.",
+        "ms": "Anda tidak boleh memenangi peraduan yang tidak pernah anda sertai, dan hadiah sah tidak akan meminta anda bayar yuran dahulu. Jangan klik pautan atau bayar apa-apa. Padam mesej tersebut.",
+        "zh": "你不可能赢得从未参加过的比赛，正规奖品也绝不会要求你先付费。请勿点击链接或付款，直接删除该消息。",
+        "ta": "நீங்கள் பங்கேற்காத போட்டியில் வெல்ல முடியாது, மேலும் உண்மையான பரிசுகள் முதலில் கட்டணம் கேட்காது. இணைப்பைக் கிளிக் செய்யவோ பணம் செலுத்தவோ வேண்டாம். செய்தியை நீக்கவும்."
+      }
     }
   ]
 }

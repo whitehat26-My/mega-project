@@ -42,6 +42,11 @@ const CASES: { text: string; expectedCategory: string; expectedLanguage: string 
     expectedCategory: "jpj_saman_scam",
     expectedLanguage: "ms",
   },
+  {
+    text: "Anda pemenang cabutan bertuah Shopee. Bayar yuran pemprosesan yang kecil untuk tuntut hadiah anda sekarang.",
+    expectedCategory: "prize_lottery_scam",
+    expectedLanguage: "ms",
+  },
 ];
 
 test("detects the correct scam category and language for known scam messages", () => {
@@ -77,6 +82,23 @@ test("buildVerdictFromRuleBased produces a scam verdict with matched red flags a
   assert.ok(verdict.redFlags.length >= 2);
   assert.ok(verdict.recommendedAction.length > 0);
   assert.equal(verdict.reportLinks.nsrcPhone, "997");
+});
+
+test("falls back to a generic caution when a message hits multiple scam signal groups but no named category", () => {
+  const text = "URGENT: verify immediately, click this link and provide your bank account details within 24 hours or your service will be terminated.";
+  const result = classifyRuleBased(text, taxonomy);
+  assert.equal(result.bestCategory, null, "should not match any specific named category");
+  const verdict = buildVerdictFromRuleBased(result, taxonomy);
+  assert.equal(verdict.riskLevel, "caution");
+  assert.equal(verdict.category, null);
+  assert.ok(verdict.redFlags.length >= 2);
+});
+
+test("does not raise a generic caution for messages hitting only one signal group", () => {
+  const text = "Please transfer money to me later, I'll explain when we meet.";
+  const result = classifyRuleBased(text, taxonomy);
+  const verdict = buildVerdictFromRuleBased(result, taxonomy);
+  assert.equal(verdict.riskLevel, "safe");
 });
 
 test("detectLanguage recognizes en/ms/zh/ta", () => {

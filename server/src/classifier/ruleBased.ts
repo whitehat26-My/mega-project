@@ -1,4 +1,5 @@
 import type { Language, MatchedRedFlag, RuleBasedResult, Taxonomy } from "../types.js";
+import { matchGenericSignals } from "./genericSignals.js";
 
 const BM_MARKERS = [
   "anda", "saya", "sila", "jangan", "akaun", "pautan", "bayar", "wang",
@@ -50,5 +51,6 @@ export function classifyRuleBased(text: string, taxonomy: Taxonomy): RuleBasedRe
     score: bestScore,
     matchedRedFlags: bestMatches,
     allScores,
+    genericSignals: matchGenericSignals(text),
   };
 }
